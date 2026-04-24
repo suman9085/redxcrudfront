@@ -1,0 +1,33 @@
+{
+  "users": [
+    {
+      "name": "test2",
+      "email": "test2@gmail.com",
+      "password": "123",
+      "phone": "78956763454",
+      "id": "h6FMYnZ2hqY"
+    },
+    {
+      "name": "lava2",
+      "email": "lava@gmail.com",
+      "password": "1234",
+      "phone": "98777721321",
+      "id": "H0dHjrRsAgo"
+    },
+    {
+      "name": "hello",
+      "email": "hello@gmail.com",
+      "password": "1234",
+      "phone": "9321423432",
+      "id": "bOn0or4f9GY"
+    },
+    {
+      "name": "ravi",
+      "email": "ravi@gamil.com",
+      "password": "123456",
+      "phone": "98732632121",
+      "id": "MuiNF3Auj04"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
